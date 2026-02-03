@@ -1,0 +1,5 @@
+# Ignore virtual environment
+backend/venv/
+
+# Ignore python cache
+__pycache__/
